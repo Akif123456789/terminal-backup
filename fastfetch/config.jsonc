@@ -1,0 +1,142 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "padding": {
+            "top": 1
+        },
+        "color": {
+            "1": "#E5A5B1",
+            "2": "#45A2BC",
+            "3": "#A96B8D",
+            "4": "#7FD4E8",
+            "5": "#C34D65",
+            "6": "#D99BC2",
+            "7": "#F2D6E2",
+            "8": "#20648D",
+            "9": "#533460"
+        }
+    },
+    "display": {
+        "separator": " 󰑃  ",
+        "color": {
+            "keys": "#7FD4E8",
+            "separator": "#A96B8D"
+        }
+    },
+    "modules": [
+        "break",
+        {
+            "type": "os",
+            "key": " DISTRO",
+            "keyColor": "#E5A5B1"
+        },
+        {
+            "type": "kernel",
+            "key": "│ ├",
+            "keyColor": "#E5A5B1"
+        },
+        {
+            "type": "packages",
+            "key": "│ ├󰏖",
+            "keyColor": "#E5A5B1"
+        },
+        {
+            "type": "shell",
+            "key": "│ └",
+            "keyColor": "#E5A5B1"
+        },
+        {
+            "type": "wm",
+            "key": " DE/WM",
+            "keyColor": "#7FD4E8"
+        },
+        {
+            "type": "wmtheme",
+            "key": "│ ├󰉼",
+            "keyColor": "#7FD4E8"
+        },
+        {
+            "type": "icons",
+            "key": "│ ├󰀻",
+            "keyColor": "#7FD4E8"
+        },
+        {
+            "type": "cursor",
+            "key": "│ ├",
+            "keyColor": "#7FD4E8"
+        },
+        {
+            "type": "terminalfont",
+            "key": "│ ├",
+            "keyColor": "#7FD4E8"
+        },
+        {
+            "type": "terminal",
+            "key": "│ └",
+            "keyColor": "#7FD4E8"
+        },
+        {
+            "type": "host",
+            "key": "󰌢 SYSTEM",
+            "keyColor": "#45A2BC"
+        },
+        {
+            "type": "cpu",
+            "key": "│ ├󰻠",
+            "keyColor": "#45A2BC"
+        },
+        {
+            "type": "gpu",
+            "key": "│ ├󰻑",
+            "format": "{2}",
+            "keyColor": "#45A2BC"
+        },
+        {
+            "type": "display",
+            "key": "│ ├󰍹",
+            "keyColor": "#45A2BC",
+            "compactType": "original-with-refresh-rate"
+        },
+        {
+            "type": "memory",
+            "key": "│ ├󰾆",
+            "keyColor": "#45A2BC"
+        },
+        {
+            "type": "swap",
+            "key": "│ ├󰓡",
+            "keyColor": "#45A2BC"
+        },
+        {
+            "type": "uptime",
+            "key": "│ ├󰅐",
+            "keyColor": "#45A2BC"
+        },
+        {
+            "type": "display",
+            "key": "│ └󰍹",
+            "keyColor": "#45A2BC"
+        },
+        {
+            "type": "sound",
+            "key": " AUDIO",
+            "format": "{2}",
+            "keyColor": "#D99BC2"
+        },
+        {
+            "type": "player",
+            "key": "│ ├󰥠",
+            "keyColor": "#D99BC2"
+        },
+        {
+            "type": "media",
+            "key": "│ └󰝚",
+            "keyColor": "#D99BC2"
+        },
+        {
+            "type": "custom",
+            "format": "\u001b[38;2;69;162;188m  \u001b[38;2;127;212;232m  \u001b[38;2;83;52;96m  \u001b[38;2;169;107;141m  \u001b[38;2;217;155;194m  \u001b[38;2;195;77;101m  \u001b[38;2;229;122;146m  \u001b[38;2;225;164;178m  \u001b[38;2;242;214;226m  \u001b[38;2;255;240;245m  \u001b[0m"
+        },
+        "break"
+    ]
+}

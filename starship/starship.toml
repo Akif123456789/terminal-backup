@@ -1,4 +1,4 @@
-# 🌿 Emerald Terminal — Starship prompt
+# 🌸 Sakura Midnight — Starship prompt
 
 format = """
 $directory$git_branch$git_status$line_break$character"""
@@ -6,24 +6,24 @@ $directory$git_branch$git_status$line_break$character"""
 [directory]
 truncation_length = 3
 truncate_to_repo = true
-format = "[$path](bold green)"
+format = "[$path](bold #7FD4E8)"
 read_only = " 🔒"
 
 [git_branch]
-symbol = "🌿 "
-format = "[$symbol$branch]($style)"
-style = "bold green"
+symbol = "🌸 "
+format = "[$symbol$branch](bold #E5A5B1)"
+style = "bold #E5A5B1"
 
 [git_status]
-format = "([$all]($style))"
-style = "bold yellow"
+format = "([$all](bold #E57A92))"
+style = "bold #E57A92"
 
 [character]
-success_symbol = "[❯](bold green)"
-error_symbol   = "[❯](bold red)"
-vimcmd_symbol  = "[❮](bold green)"
+success_symbol = "[❯](bold #E5A5B1)"
+error_symbol   = "[❯](bold #C34D65)"
+vimcmd_symbol  = "[❮](bold #45A2BC)"
 
 [cmd_duration]
 min_time = 500
-format = "took [$duration]($style) "
-style = "bold yellow"
+format = "took [$duration](bold #F7C7D2) "
+style = "bold #F7C7D2"

@@ -1,4 +1,4 @@
-# 🌿 Emerald Terminal — minimal Zsh configuration
+# 🌸 Sakura Midnight — minimal Zsh configuration
 
 export TERM="xterm-256color"
 
@@ -18,6 +18,11 @@ compinit
 
 # Starship prompt
 eval "$(starship init zsh)"
+
+# Sakura Midnight welcome (interactive TTY only)
+if [[ -o interactive && -t 1 ]] && command -v fastfetch >/dev/null; then
+  fastfetch
+fi
 
 # Aliases
 alias ll='ls -lah'

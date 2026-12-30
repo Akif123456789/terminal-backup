@@ -1,0 +1,13 @@
+# Zsh completion cache
+.zcompdump*
+zsh/.zcompdump*
+
+# Backups created by install.sh
+*.bak
+
+# Editor / OS files
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
