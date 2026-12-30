@@ -1,0 +1,29 @@
+# 🌿 Emerald Terminal — Starship prompt
+
+format = """
+$directory$git_branch$git_status$line_break$character"""
+
+[directory]
+truncation_length = 3
+truncate_to_repo = true
+format = "[$path](bold green)"
+read_only = " 🔒"
+
+[git_branch]
+symbol = "🌿 "
+format = "[$symbol$branch]($style)"
+style = "bold green"
+
+[git_status]
+format = "([$all]($style))"
+style = "bold yellow"
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol   = "[❯](bold red)"
+vimcmd_symbol  = "[❮](bold green)"
+
+[cmd_duration]
+min_time = 500
+format = "took [$duration]($style) "
+style = "bold yellow"
